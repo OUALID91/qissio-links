@@ -1,0 +1,39 @@
+/* Qissio brand overrides for LittleLink — dark teal + gold, Arabic-first typography */
+
+html.theme-dark body {
+  background-color: #0b3532;
+  background-image: radial-gradient(ellipse at top, #115049 0%, #0b3532 60%);
+  color: #f5efe0;
+  font-family: "Segoe UI", Tahoma, "Noto Kufi Arabic", "Noto Naskh Arabic", Arial, sans-serif;
+}
+
+html.theme-dark h1 {
+  color: #d9a94f;
+}
+
+html.theme-dark h1 .latin {
+  font-size: 0.55em;
+  color: #f5efe0;
+  letter-spacing: 0.04em;
+}
+
+html.theme-dark p {
+  color: #f5efe0;
+}
+
+html.theme-dark p.schedule {
+  color: #d9a94f;
+  font-weight: 700;
+  margin-top: -1.5rem;
+}
+
+html.theme-dark footer p {
+  color: #b9cdc9;
+  font-size: 0.9rem;
+}
+
+/* In RTL the brand-button icon sits on the right; keep a small gap from the label */
+[dir="rtl"] .button .icon {
+  margin-right: 0;
+  margin-left: 0.5rem;
+}
